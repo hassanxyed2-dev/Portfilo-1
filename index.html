@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Hassan Gillani | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Syed Hassan Gillani</h1>
+        <h3>Aspiring Web Developer</h3>
+
+        <p>Email: <a href="mailto:hassan.xyed2@gmail.com">hassan.xyed2@gmail.com</a></p>
+        <p>Phone: <a href="tel:+923086381051">0308-6381051</a></p>
+        <p>Location: Punjab, Pakistan</p>
+
+        <div class="socials">
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a> |
+            <a href="https://github.com/dashboard" target="_blank">GitHub</a>
+        </div>
+    </header>
+
+    <hr>
+
+    <section id="About-me">
+        <h2>About Me</h2>
+        <div class="about-wrap">
+            <img src="hassan.png" alt="Syed Hassan Gillani" class="profile-pic">
+            <p>
+                I am a beginner web developer learning HTML, CSS and JavaScript.<br>
+                I love building websites and exploring new technologies.
+            </p>
+        </div>
+        <table border="1">
+            <tr><th>Date of Birth</th><td>2005</td></tr>
+            <tr><th>Nationality</th><td>Pakistani</td></tr>
+            <tr><th>Languages</th><td>Urdu, English</td></tr>
+            <tr><th>Hobbies</th><td>Badminton, Gaming</td></tr>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="Education">
+        <h2>Education</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Degree</th>
+                    <th>Institute</th>
+                    <th>Year</th>
+                    <th>Grade</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Matric</td>
+                    <td>Govt. High School Muhammad Shah</td>
+                    <td>2020</td>
+                    <td>80%</td>
+                </tr>
+                <tr>
+                    <td>Intermediate</td>
+                    <td>Aspire College Vehari</td>
+                    <td>2022</td>
+                    <td>76%</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="Skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>Technical Skills
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </li>
+        </ul>
+        <ol>
+            <li>Communication</li>
+            <li>Team Work</li>
+            <li>Problem Solving</li>
+        </ol>
+    </section>
+
+    <hr>
+
+    <section id="Projects">
+        <h2>Projects</h2>
+        <article>
+            <h3>School Website</h3>
+            <p>A simple school website built using HTML.</p>
+            <ul><li>HTML</li></ul>
+            <a href="https://github.com/dashboard" target="_blank">View on GitHub</a>
+        </article>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <label>Name:</label>
+            <input type="text" required>
+            <br>
+            <label>Email:</label>
+            <input type="email" required>
+            <br>
+            <label>Subject:</label>
+            <input type="text">
+            <br>
+            <label>Message:</label>
+            <textarea rows="5"></textarea>
+            <br>
+            <button type="submit">Send</button>
+            <p id="form-status"></p>
+        </form>
+    </section>
+
+    <hr>
+
+    <section id="media">
+        <h2>Media</h2>
+        <video width="300" controls>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <br>
+        <audio controls>
+            <source src="audio.mp3" type="audio/mp3">
+        </audio>
+        <br>
+        <!-- Yahan apni asal location ka Google Maps "Embed" link daalna -->
+        <iframe width="300" height="200"
+            src="https://www.google.com/maps?q=Vehari,Punjab,Pakistan&output=embed"
+            loading="lazy">
+        </iframe>
+    </section>
+
+    <hr>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Syed Hassan Gillani. All Rights Reserved.</p>
+        <p>
+            Follow me:
+            <a href="https://facebook.com" target="_blank">Facebook</a> |
+            <a href="https://twitter.com" target="_blank">Twitter</a> |
+            <a href="https://instagram.com" target="_blank">Instagram</a> |
+            <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
